@@ -1,4 +1,4 @@
-## MeetUp Store Shape:
+## GatherUp Store Shape:
 
 ```js
 store = {
