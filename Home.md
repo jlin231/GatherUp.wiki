@@ -11,9 +11,9 @@ Welcome to the GatherUp wiki!
 
 ## Feature List
 
--Details on app features.
+- Details on app features.
 
 ## Redux Store Shape
 
--Pseudo code for the Redux store state. 
+- Pseudo code for the Redux store state. 
 
