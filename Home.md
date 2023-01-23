@@ -9,11 +9,11 @@ Welcome to the GatherUp wiki!
 
 - Schema of the SQlite3 database.
 
-##Feature List
+## Feature List
 
 -Details on app features.
 
-##Redux Store Shape
+## Redux Store Shape
 
 -Pseudo code for the Redux store state. 
 
